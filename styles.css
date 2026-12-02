@@ -1,0 +1,277 @@
+
+html {
+    display: block;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Times;
+    background-color: white;
+    color: white;
+}
+
+body {
+    display: block;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", serif;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+}
+
+main {
+    width: 320px;
+    max-width: 85%;
+    margin: 275px auto;
+}
+
+header {
+    text-align: left;
+    margin-bottom: 65px;
+}
+
+h1 {
+    font-family: "Times New Roman", serif;
+    font-size: 32px;
+    font-weight: normal;
+    margin: 0;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+nav a {
+    display: table;
+    margin-bottom: 24px;
+    font-size: 12px;
+}
+
+footer {
+    display: flex;
+    gap: 20px;
+    margin-top: 60px;
+    font-size: 12px;
+}
+
+footer a {
+    color: #808080;
+}
+
+.copyright {
+    position: fixed;
+    bottom: 10px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    color: black;
+}
+
+.resume-container {
+    width: min(550px, 90vw);
+    margin: 0 auto;
+}
+
+.resume-nav {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+.resume-preview {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: calc(100vh - 100px);
+    margin: 0 auto;
+}
+
+.resume-page {
+    background-color: black;
+    color: white;
+    min-height: 100%;
+}
+.resume-page a {
+    color: white;
+}
+
+.resume-page .copyright {
+    color: white;
+    bottom: 10px;
+}
+
+body.resume-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.contact-page {
+    background-color: black;
+    color: white;
+}
+
+.contact-container {
+    width: 320px;
+    max-width: 85%;
+    margin: 275px auto 0;
+}
+
+body.contact-page {
+    display: block;
+}
+
+.contact-container h1 {
+    margin: 0 0 5px;
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+.contact-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+    font-size: 12px;
+}
+
+.contact-links a {
+    display: inline;
+}
+
+.contact-back {
+    display: inline-block;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+.contact-page .copyright {
+    color: white;
+}
+
+.about-page {
+    background-color: black;
+    color: white;
+}
+
+body.about-page {
+    display: block;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 240px 320px;
+    gap: 40px;
+    width: 600px;
+    max-width: none;
+    margin: 275px 0 0 calc(50% - 260px);
+}
+
+.about-image {
+    display: block;
+    width: 240px;
+    height: 320px;
+    object-fit: cover;
+}
+
+.about-container h1 {
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.about-container p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.about-back {
+    display: inline-block;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+.about-page .copyright {
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        width: 320px;
+        max-width: 85%;
+        margin: 100px auto 0;
+    }
+
+    .about-image {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 4;
+    }
+}
+
+.experience-page {
+    background-color: black;
+    color: white;
+}
+
+.experience-container {
+    width: 320px;
+    max-width: 85%;
+    margin: 275px auto 0;
+}
+
+.experience-container h1 {
+    margin: 0 0 5px;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.experience-entries {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    font-size: 12px;
+}
+
+.experience-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 100px;
+}
+
+.experience-back {
+    display: inline-block;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+.experience-page .copyright {
+    color: white;
+}
+
+.experience-company {
+    text-align: left;
+}
+
+.experience-role {
+    text-align: right;
+    font-style: italic;
+}
